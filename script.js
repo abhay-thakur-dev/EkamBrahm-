@@ -1,5 +1,5 @@
 /* =========================================================================
-   OUTLAW.LTD — Vanilla JavaScript
+   EkamBrahm — Vanilla JavaScript
    No frameworks. No dependencies. Just JS.
    ========================================================================= */
 (function () {
@@ -7,7 +7,7 @@
 
   /* ----- Gallery Data ----- */
   var GALLERY_IMAGES = [
-    { src: '1-photo.jpg', alt: 'Outlaw.ltd' },
+    { src: '1-photo.jpg', alt: 'EkamBrahm' },
     { src: '2-photo.jpg', alt: 'Sanatan X Logo' },
     { src: '3-photo.jpg', alt: 'Mahadev Adiyogi' },
     { src: '4-photo.jpg', alt: 'Shiv Shambhu' },
@@ -15,7 +15,7 @@
     { src: '6-photo.jpg', alt: 'Shiv Sanatan' },
   ];
 
-  var STORAGE_KEY = 'outlaw-theme';
+  var STORAGE_KEY = 'ekambrahm-theme';
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* ----- Theme Toggle ----- */
